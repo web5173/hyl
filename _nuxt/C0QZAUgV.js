@@ -1,0 +1,1 @@
+import{_ as c}from"./DN4kFdMH.js";import{u as e}from"./DmX1c_Ia.js";import{J as s,K as a,y as n}from"./C85TyJ_I.js";import"./DDA8OuP9.js";import"./UzNpy13j.js";const g={__name:"index",setup(_){const{getProductsByCategory:o}=e(),t=o();return(p,u)=>{const r=c;return n(),s(r,{"category-products":a(t)},null,8,["category-products"])}}};export{g as default};

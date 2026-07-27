@@ -1,0 +1,1 @@
+.hover-zoom{transition:transform .3s ease-out;will-change:transform}.hover-zoom:hover{transform:scale(1.25);z-index:5173}.forced-aspect{aspect-ratio:1/1;height:auto;width:100%}
